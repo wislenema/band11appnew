@@ -28,5 +28,9 @@
     "connect": "banner",
     "watch_brands": "banner",
     "tools": "native"
-  }
+  },
+  "app_redirect": {
+  "status": true,
+  "redirect_url": ""
+}
 }
