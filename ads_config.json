@@ -18,8 +18,8 @@
   },
   "interstitial": { "enabled": true, "frequency": 3 },
   "app_open": { "enabled": true },
-  "privacy_policy_url": "https://example.com/privacy",
-  "feedback_email": "developer@example.com",
+  "privacy_policy_url": "https://lagipulaada.blogspot.com/p/privacy-policy-band11.html",
+  "feedback_email": "bebirova.zoya@gmail.com",
   "placements": {
     "home": "banner",
     "connected_watch": "native",
