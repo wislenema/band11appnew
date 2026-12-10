@@ -16,18 +16,18 @@
     "interstitial": "",
     "app_open": ""
   },
-  "interstitial": { "enabled": true, "frequency": 3 },
-  "app_open": { "enabled": true },
+  "interstitial": { "enabled": false, "frequency": 30 },
+  "app_open": { "enabled": false },
   "privacy_policy_url": "https://lagipulaada.blogspot.com/p/privacy-policy-band11.html",
   "feedback_email": "bebirova.zoya@gmail.com",
   "placements": {
-    "home": "banner",
-    "connected_watch": "native",
-    "watch_face": "native",
-    "settings": "native",
-    "connect": "banner",
-    "watch_brands": "banner",
-    "tools": "native"
+    "home": "off",
+    "connected_watch": "off",
+    "watch_face": "off",
+    "settings": "off",
+    "connect": "off",
+    "watch_brands": "off",
+    "tools": "off"
   },
   "app_redirect": {
   "status": true,
